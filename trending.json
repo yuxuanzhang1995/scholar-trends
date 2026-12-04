@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-03 05:54Z",
+ "generated": "2026-12-04 06:34Z",
  "source": "scirate.com",
  "windows": {
   "today": {
    "papers": [],
    "keywords": [],
-   "error": "HTTP Error 403: Forbidden"
+   "error": "HTTP Error 526: <none>"
   },
   "week": {
    "papers": [],
    "keywords": [],
-   "error": "HTTP Error 403: Forbidden"
+   "error": "HTTP Error 526: <none>"
   },
   "month": {
    "papers": [],
    "keywords": [],
-   "error": "HTTP Error 403: Forbidden"
+   "error": "HTTP Error 526: <none>"
   },
   "year": {
    "papers": [],
    "keywords": [],
-   "error": "HTTP Error 403: Forbidden"
+   "error": "HTTP Error 526: <none>"
   }
  }
 }
