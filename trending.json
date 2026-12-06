@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 14:54Z",
+ "generated": "2026-12-06 14:52Z",
  "source": "scirate.com",
  "windows": {
   "today": {
@@ -7,37 +7,37 @@
     {
      "id": "2612.04638",
      "title": "Noise-induced quantum advantage in nonlinear differential equations",
-     "scites": 77
+     "scites": 89
     },
     {
      "id": "2612.05984",
      "title": "Efficient and Addressable Magic State Cultivation on High-Rate Codes",
-     "scites": 73
+     "scites": 79
     },
     {
      "id": "2612.06260",
      "title": "Sampling from Pauli Representations of Quantum States",
-     "scites": 56
+     "scites": 60
     },
     {
      "id": "2612.06180",
      "title": "Exploiting system geometry and spatial Markovianity to simulate quantum circuits",
-     "scites": 47
-    },
-    {
-     "id": "2612.06204",
-     "title": "Shallow quantum circuits beat prime modular circuits",
-     "scites": 25
+     "scites": 50
     },
     {
      "id": "2612.05978",
      "title": "The Computational Complexity of Translation Invariant Quantum Systems",
-     "scites": 24
+     "scites": 29
+    },
+    {
+     "id": "2612.06204",
+     "title": "Shallow quantum circuits beat prime modular circuits",
+     "scites": 26
     },
     {
      "id": "2612.05901",
      "title": "From Steiner trees to exact maximum-likelihood decoding of the gross code: an explicit PEPS representation of bivariate bicycle codes and its applications",
-     "scites": 20
+     "scites": 21
     },
     {
      "id": "2612.04655",
@@ -45,27 +45,27 @@
      "scites": 17
     },
     {
-     "id": "2612.06097",
-     "title": "Quantum entropies violate classical entropy inequalities without entanglement",
-     "scites": 14
+     "id": "2612.06196",
+     "title": "A half-page proof of Frenkel's integral formula",
+     "scites": 15
     },
     {
-     "id": "2612.05603",
-     "title": "Stabilizer tensor networks: advantages and limitations",
-     "scites": 14
+     "id": "2612.06097",
+     "title": "Quantum entropies violate classical entropy inequalities without entanglement",
+     "scites": 15
     }
    ],
    "keywords": [
     {
      "word": "quantum circuits",
      "papers": 2,
-     "scites": 72,
+     "scites": 76,
      "score": 100
     },
     {
      "word": "quantum metrology",
      "papers": 2,
-     "scites": 23,
+     "scites": 24,
      "score": 66
     },
     {
@@ -93,12 +93,17 @@
     {
      "id": "2611.39255",
      "title": "Topological phases and extendible states",
-     "scites": 103
+     "scites": 107
     },
     {
      "id": "2612.04638",
      "title": "Noise-induced quantum advantage in nonlinear differential equations",
-     "scites": 77
+     "scites": 89
+    },
+    {
+     "id": "2612.05984",
+     "title": "Efficient and Addressable Magic State Cultivation on High-Rate Codes",
+     "scites": 79
     },
     {
      "id": "2611.37887",
@@ -108,12 +113,7 @@
     {
      "id": "2612.00529",
      "title": "Train classically, deploy classically: spoofing quantum generative modeling?",
-     "scites": 75
-    },
-    {
-     "id": "2612.05984",
-     "title": "Efficient and Addressable Magic State Cultivation on High-Rate Codes",
-     "scites": 73
+     "scites": 76
     },
     {
      "id": "2611.41528",
@@ -123,72 +123,72 @@
     {
      "id": "2611.41716",
      "title": "Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application",
-     "scites": 66
+     "scites": 68
     },
     {
      "id": "2612.00150",
      "title": "Trace distance as the unique extension of total variation distance",
-     "scites": 63
+     "scites": 65
     },
     {
      "id": "2612.00219",
      "title": "Theory of Randomized Block Encoding",
-     "scites": 62
+     "scites": 63
     },
     {
      "id": "2612.06260",
      "title": "Sampling from Pauli Representations of Quantum States",
-     "scites": 56
+     "scites": 60
     }
    ],
    "keywords": [
     {
      "word": "quantum advantage",
      "papers": 4,
-     "scites": 158,
+     "scites": 173,
      "score": 100
     },
     {
      "word": "quantum circuits",
      "papers": 3,
-     "scites": 102,
-     "score": 70
+     "scites": 109,
+     "score": 69
     },
     {
      "word": "generative modeling",
      "papers": 2,
-     "scites": 122,
-     "score": 64
+     "scites": 124,
+     "score": 61
     },
     {
      "word": "topological phases",
      "papers": 2,
-     "scites": 116,
-     "score": 62
+     "scites": 121,
+     "score": 60
     },
     {
      "word": "magic states",
      "papers": 2,
-     "scites": 73,
-     "score": 48
+     "scites": 76,
+     "score": 47
     },
     {
      "word": "shallow quantum",
      "papers": 2,
-     "scites": 55,
+     "scites": 59,
      "score": 42
     },
     {
      "word": "decoding quantum",
      "papers": 2,
      "scites": 55,
-     "score": 42
+     "score": 41
     },
     {
      "word": "clifford hierarchy",
      "papers": 2,
-     "scites": 51,
-     "score": 41
+     "scites": 52,
+     "score": 40
     }
    ]
   },
@@ -212,12 +212,12 @@
     {
      "id": "2611.08254",
      "title": "Entropic measures of quantum information",
-     "scites": 111
+     "scites": 112
     },
     {
      "id": "2611.39255",
      "title": "Topological phases and extendible states",
-     "scites": 103
+     "scites": 107
     },
     {
      "id": "2611.24640",
@@ -249,32 +249,32 @@
     {
      "word": "quantum circuits",
      "papers": 4,
-     "scites": 266,
+     "scites": 269,
      "score": 100
     },
     {
      "word": "proof aaronson-ambainis",
      "papers": 3,
      "scites": 257,
-     "score": 86
+     "score": 85
     },
     {
      "word": "aaronson-ambainis conjecture",
      "papers": 3,
      "scites": 257,
-     "score": 86
+     "score": 85
     },
     {
      "word": "magic state",
      "papers": 3,
-     "scites": 214,
+     "scites": 220,
      "score": 78
     },
     {
      "word": "quantum advantage",
      "papers": 3,
-     "scites": 179,
-     "score": 71
+     "scites": 192,
+     "score": 73
     },
     {
      "word": "quantum error",
@@ -291,7 +291,7 @@
     {
      "word": "quantum information",
      "papers": 2,
-     "scites": 201,
+     "scites": 202,
      "score": 63
     }
    ]
@@ -311,7 +311,7 @@
     {
      "id": "2609.40351",
      "title": "All Unitaries Have Constant Depth Quantum Circuits",
-     "scites": 307
+     "scites": 308
     },
     {
      "id": "2605.10943",
@@ -389,7 +389,7 @@
     {
      "word": "quantum circuits",
      "papers": 3,
-     "scites": 591,
+     "scites": 592,
      "score": 54
     },
     {
