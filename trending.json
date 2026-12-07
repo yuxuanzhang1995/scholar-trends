@@ -1,119 +1,88 @@
 {
- "generated": "2026-12-06 14:52Z",
+ "generated": "2026-12-07 17:53Z",
  "source": "scirate.com",
  "windows": {
   "today": {
    "papers": [
     {
-     "id": "2612.04638",
-     "title": "Noise-induced quantum advantage in nonlinear differential equations",
-     "scites": 89
+     "id": "2612.06857",
+     "title": "Agent Is All You Need: An Adaptive Learner for Code Distance Certification at Scale",
+     "scites": 44
     },
     {
-     "id": "2612.05984",
-     "title": "Efficient and Addressable Magic State Cultivation on High-Rate Codes",
-     "scites": 79
+     "id": "2612.06657",
+     "title": "SNAP: a global synthesis protocol for quantum circuits",
+     "scites": 31
     },
     {
-     "id": "2612.06260",
-     "title": "Sampling from Pauli Representations of Quantum States",
-     "scites": 60
+     "id": "2612.06634",
+     "title": "Near-optimal learning of observable dynamics in digital quantum simulation",
+     "scites": 19
     },
     {
-     "id": "2612.06180",
-     "title": "Exploiting system geometry and spatial Markovianity to simulate quantum circuits",
-     "scites": 50
-    },
-    {
-     "id": "2612.05978",
-     "title": "The Computational Complexity of Translation Invariant Quantum Systems",
-     "scites": 29
-    },
-    {
-     "id": "2612.06204",
-     "title": "Shallow quantum circuits beat prime modular circuits",
-     "scites": 26
-    },
-    {
-     "id": "2612.05901",
-     "title": "From Steiner trees to exact maximum-likelihood decoding of the gross code: an explicit PEPS representation of bivariate bicycle codes and its applications",
-     "scites": 21
-    },
-    {
-     "id": "2612.04655",
-     "title": "Genuine advantages of coherent feedback-control in quantum metrology",
+     "id": "2612.06725",
+     "title": "Exponential Lower Bounds for Non-Commutative Circuits",
      "scites": 17
     },
     {
-     "id": "2612.06196",
-     "title": "A half-page proof of Frenkel's integral formula",
-     "scites": 15
+     "id": "2612.06404",
+     "title": "Classical Local Algorithms Beat QAOA on the Ring of Disagrees",
+     "scites": 17
     },
     {
-     "id": "2612.06097",
-     "title": "Quantum entropies violate classical entropy inequalities without entanglement",
-     "scites": 15
+     "id": "2612.06602",
+     "title": "Exploiting Pauli Commutation Don't-Cares for Global Clifford+T Optimization",
+     "scites": 12
+    },
+    {
+     "id": "2612.07034",
+     "title": "SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders",
+     "scites": 9
+    },
+    {
+     "id": "2612.06400",
+     "title": "Cluster Decoders Part I: Near-Optimality on the Surface Code",
+     "scites": 8
+    },
+    {
+     "id": "2612.06566",
+     "title": "Resolution of the BB84 bound-secrecy problem and exact limits of classical key distillation",
+     "scites": 7
+    },
+    {
+     "id": "2612.06433",
+     "title": "The One Half Threshold for Local Additivity of R\u00e9nyi Output Entropy",
+     "scites": 7
     }
    ],
-   "keywords": [
-    {
-     "word": "quantum circuits",
-     "papers": 2,
-     "scites": 76,
-     "score": 100
-    },
-    {
-     "word": "quantum metrology",
-     "papers": 2,
-     "scites": 24,
-     "score": 66
-    },
-    {
-     "word": "tensor networks",
-     "papers": 2,
-     "scites": 18,
-     "score": 62
-    },
-    {
-     "word": "set cover",
-     "papers": 2,
-     "scites": 6,
-     "score": 54
-    },
-    {
-     "word": "generalized sorting",
-     "papers": 2,
-     "scites": 4,
-     "score": 53
-    }
-   ]
+   "keywords": []
   },
   "week": {
    "papers": [
     {
      "id": "2611.39255",
      "title": "Topological phases and extendible states",
-     "scites": 107
+     "scites": 110
     },
     {
      "id": "2612.04638",
      "title": "Noise-induced quantum advantage in nonlinear differential equations",
-     "scites": 89
+     "scites": 99
     },
     {
      "id": "2612.05984",
      "title": "Efficient and Addressable Magic State Cultivation on High-Rate Codes",
-     "scites": 79
-    },
-    {
-     "id": "2611.37887",
-     "title": "Product Formulae with Exponentially Improved Overhead",
-     "scites": 77
+     "scites": 85
     },
     {
      "id": "2612.00529",
      "title": "Train classically, deploy classically: spoofing quantum generative modeling?",
-     "scites": 76
+     "scites": 79
+    },
+    {
+     "id": "2611.41716",
+     "title": "Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application",
+     "scites": 71
     },
     {
      "id": "2611.41528",
@@ -121,74 +90,74 @@
      "scites": 69
     },
     {
-     "id": "2611.41716",
-     "title": "Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application",
-     "scites": 68
-    },
-    {
      "id": "2612.00150",
      "title": "Trace distance as the unique extension of total variation distance",
-     "scites": 65
+     "scites": 68
     },
     {
      "id": "2612.00219",
      "title": "Theory of Randomized Block Encoding",
-     "scites": 63
+     "scites": 64
     },
     {
      "id": "2612.06260",
      "title": "Sampling from Pauli Representations of Quantum States",
-     "scites": 60
+     "scites": 63
+    },
+    {
+     "id": "2612.02236",
+     "title": "Exponential lower bounds on exact stabilizer rank of magic states",
+     "scites": 59
     }
    ],
    "keywords": [
     {
      "word": "quantum advantage",
      "papers": 4,
-     "scites": 173,
+     "scites": 185,
      "score": 100
     },
     {
      "word": "quantum circuits",
-     "papers": 3,
-     "scites": 109,
-     "score": 69
+     "papers": 4,
+     "scites": 146,
+     "score": 89
     },
     {
      "word": "generative modeling",
      "papers": 2,
-     "scites": 124,
-     "score": 61
+     "scites": 129,
+     "score": 60
     },
     {
      "word": "topological phases",
      "papers": 2,
-     "scites": 121,
-     "score": 60
+     "scites": 125,
+     "score": 59
+    },
+    {
+     "word": "exponential lower",
+     "papers": 2,
+     "scites": 76,
+     "score": 46
+    },
+    {
+     "word": "lower bounds",
+     "papers": 2,
+     "scites": 76,
+     "score": 46
     },
     {
      "word": "magic states",
      "papers": 2,
-     "scites": 76,
-     "score": 47
+     "scites": 79,
+     "score": 46
     },
     {
      "word": "shallow quantum",
      "papers": 2,
-     "scites": 59,
+     "scites": 62,
      "score": 42
-    },
-    {
-     "word": "decoding quantum",
-     "papers": 2,
-     "scites": 55,
-     "score": 41
-    },
-    {
-     "word": "clifford hierarchy",
-     "papers": 2,
-     "scites": 52,
-     "score": 40
     }
    ]
   },
@@ -197,7 +166,7 @@
     {
      "id": "2611.34921",
      "title": "Bound Entanglement with Negative Partial Transpose Exists in Every Local Dimension at Least Three",
-     "scites": 166
+     "scites": 167
     },
     {
      "id": "2611.23919",
@@ -210,14 +179,9 @@
      "scites": 117
     },
     {
-     "id": "2611.08254",
-     "title": "Entropic measures of quantum information",
-     "scites": 112
-    },
-    {
      "id": "2611.39255",
      "title": "Topological phases and extendible states",
-     "scites": 107
+     "scites": 110
     },
     {
      "id": "2611.24640",
@@ -235,6 +199,11 @@
      "scites": 100
     },
     {
+     "id": "2612.04638",
+     "title": "Noise-induced quantum advantage in nonlinear differential equations",
+     "scites": 99
+    },
+    {
      "id": "2611.11626",
      "title": "Proof of the Aaronson-Ambainis Conjecture: An Exposition",
      "scites": 96
@@ -247,52 +216,52 @@
    ],
    "keywords": [
     {
-     "word": "quantum circuits",
-     "papers": 4,
-     "scites": 269,
-     "score": 100
-    },
-    {
      "word": "proof aaronson-ambainis",
      "papers": 3,
      "scites": 257,
-     "score": 85
+     "score": 100
     },
     {
      "word": "aaronson-ambainis conjecture",
      "papers": 3,
      "scites": 257,
-     "score": 85
+     "score": 100
     },
     {
      "word": "magic state",
      "papers": 3,
-     "scites": 220,
-     "score": 78
+     "scites": 226,
+     "score": 94
     },
     {
      "word": "quantum advantage",
      "papers": 3,
-     "scites": 192,
-     "score": 73
+     "scites": 204,
+     "score": 90
+    },
+    {
+     "word": "quantum circuits",
+     "papers": 3,
+     "scites": 187,
+     "score": 86
     },
     {
      "word": "quantum error",
      "papers": 3,
      "scites": 158,
-     "score": 67
+     "score": 81
     },
     {
      "word": "error correction",
      "papers": 3,
      "scites": 158,
-     "score": 67
+     "score": 81
     },
     {
-     "word": "quantum information",
+     "word": "efficient classical",
      "papers": 2,
-     "scites": 202,
-     "score": 63
+     "scites": 195,
+     "score": 71
     }
    ]
   },
